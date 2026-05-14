@@ -1,0 +1,11 @@
+# config.yaml
+retriever:
+  top_k: 5
+  type: bm25
+
+pipeline:
+  max_tokens: 1000
+  temperature: 0.7
+
+logging:
+  level: INFO
